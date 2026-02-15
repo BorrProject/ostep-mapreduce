@@ -1,0 +1,1 @@
+./wordcount tests/11.in.* | sort
