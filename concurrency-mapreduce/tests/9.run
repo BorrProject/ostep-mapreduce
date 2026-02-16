@@ -1,0 +1,1 @@
+./wordcount tests/9.in | sort
